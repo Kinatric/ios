@@ -1,6 +1,6 @@
-# Kinatric ios
+# Kinatric iOS
 
-Repository licensing policy for future ios development. No application code is included yet.
+iOS software for the Kinatric robotics platform.
 
 ## License
 
